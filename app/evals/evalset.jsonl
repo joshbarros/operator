@@ -1,0 +1,5 @@
+{"id": "time", "question": "What time is it?", "expect_tool": "get_time", "must_include": ["UTC"]}
+{"id": "status", "question": "What is the current status?", "expect_tool": "get_status", "must_include": ["LLM"]}
+{"id": "harness", "question": "What is this harness?", "expect_tool": "search_kb", "must_include": ["tool-using agent harness"]}
+{"id": "tools", "question": "How do tools work here?", "expect_tool": "search_kb", "must_include": ["JSON schemas"]}
+{"id": "fallback", "question": "What happens without a key?", "expect_tool": "search_kb", "must_include": ["fallback"]}

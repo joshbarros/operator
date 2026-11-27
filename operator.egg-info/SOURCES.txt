@@ -1,0 +1,16 @@
+LICENSE
+README.md
+pyproject.toml
+app/__init__.py
+app/agent.py
+app/config.py
+app/main.py
+app/providers.py
+app/tools.py
+app/evals/__init__.py
+app/evals/run_evals.py
+operator.egg-info/PKG-INFO
+operator.egg-info/SOURCES.txt
+operator.egg-info/dependency_links.txt
+operator.egg-info/requires.txt
+operator.egg-info/top_level.txt
